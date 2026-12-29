@@ -5,18 +5,18 @@ class AlcifraCli < Formula
   # The package-manager-neutral default (everything that is not macOS runs this archive); the on_macos blocks
   # below override it there. Homebrew's formula audit allows no url inside on_linux, and a top-level url AFTER
   # on_macos would override it again on a Mac — the order is load-bearing, not style.
-  url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.0/alcifra-tool-0.87.0-linux-x64.tar.gz"
-  version "0.87.0"
-  sha256 "9b61bf9e9bba22f5e86e0fcda80e09de4fd45f202901f69aeccc23f2c2935ff4"
+  url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.1/alcifra-tool-0.87.1-linux-x64.tar.gz"
+  version "0.87.1"
+  sha256 "c19573ede0bfc2cc72388f3000f2fbd8ee7b6b5f7ccf6d4285fc66314c1bb786"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.0/alcifra-tool-0.87.0-osx-arm64.tar.gz"
-      sha256 "b7d0faeb51686ab60f6773bc98bd679d2971021c890171ea7ea3dce167d77cb6"
+      url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.1/alcifra-tool-0.87.1-osx-arm64.tar.gz"
+      sha256 "d909c99cfad096d6beb9ce3b049c6bbfdb3acb966615fa41c9e2dbfa672e3889"
     else
-      url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.0/alcifra-tool-0.87.0-osx-x64.tar.gz"
-      sha256 "22f9f85089c30bae5b018efd2f1cf76d38e6dea79579456a3912f504bc09eb92"
+      url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.1/alcifra-tool-0.87.1-osx-x64.tar.gz"
+      sha256 "0c191b4fa83d49db7663b034a944ec193a47c7edd29f38fc78e625e8d9ff5839"
     end
   end
 
