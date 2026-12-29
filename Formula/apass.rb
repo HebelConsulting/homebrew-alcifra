@@ -5,18 +5,18 @@ class Apass < Formula
   # The package-manager-neutral default (everything that is not macOS runs this archive); the on_macos blocks
   # below override it there. Homebrew's formula audit allows no url inside on_linux, and a top-level url AFTER
   # on_macos would override it again on a Mac — the order is load-bearing, not style.
-  url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.2/apass-tool-0.87.2-linux-x64.tar.gz"
-  version "0.87.2"
-  sha256 "03a83b91e97bde70ed4960e7d50282346bff75843e51c52a6c9fd9a5fd3aaa62"
+  url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.3/apass-tool-0.87.3-linux-x64.tar.gz"
+  version "0.87.3"
+  sha256 "f649d47505f60c8a61351d85654339418e2411b4c9bc4fd3b97be68c193f727e"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.2/apass-tool-0.87.2-osx-arm64.tar.gz"
-      sha256 "3426093ea97e6d78f787f3bc3cc3ab55b0e76521a5c2e0377a5efd015d28c170"
+      url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.3/apass-tool-0.87.3-osx-arm64.tar.gz"
+      sha256 "8f19f1a5a606c59e72f1b9135a05400269e486023a58b6ea182cf5d4559d3960"
     else
-      url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.2/apass-tool-0.87.2-osx-x64.tar.gz"
-      sha256 "34ed2e3729b62a133c4d4749b84a10e3d6541df2f1dc1057202b6a7f2bf3902b"
+      url "https://github.com/HebelConsulting/Alcifra/releases/download/v0.87.3/apass-tool-0.87.3-osx-x64.tar.gz"
+      sha256 "0b07b041f930bc5fcff2d5a261b98de48e2e7dfed2bf55593bae1e576174e77f"
     end
   end
 
