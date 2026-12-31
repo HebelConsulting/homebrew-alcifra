@@ -2,9 +2,9 @@
 cask "alcifra-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.87.5"
-  sha256 arm:   "183006bb54c370c75d0676a2fb775489f97faa3b73257a9b9ed912e155806cb9",
-         intel: "b167c7ff373b53e19b0ce9253ddba20eaf59c6d490f24410d39efc84b030ef8f"
+  version "0.88.0"
+  sha256 arm:   "4debd6b78a3f7c3029fe0df1355ef8eb5a4320549d602af75f6db1ece869dff9",
+         intel: "bf1b09565c0aed7f23d8ae59f6795635d49f14e3b032649ec6f76211caf03d77"
 
   url "https://github.com/HebelConsulting/Alcifra/releases/download/v#{version}/Alcifra-#{version}-#{arch}.dmg"
   name "Alcifra"
